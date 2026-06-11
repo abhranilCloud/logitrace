@@ -3,3 +3,5 @@ const express = require('express'); const db = require('../db'); const router = 
 // Stock update route
 
 // Shipment status route
+
+// Stock update route
