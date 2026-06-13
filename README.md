@@ -34,3 +34,5 @@ MIT License
 <!-- Installation steps -->
 
 <!-- Inventory API docs -->
+
+<!-- Features breakdown -->
