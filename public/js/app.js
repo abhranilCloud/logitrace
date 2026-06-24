@@ -3,3 +3,5 @@ const API = '/api'; async function getInventory() { const res = await fetch(API 
 // SKU search filter
 
 // SKU search filter
+
+// Error alert
